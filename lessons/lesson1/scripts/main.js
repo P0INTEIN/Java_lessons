@@ -9,3 +9,4 @@ let b = 1000;
 console.log(typeof b,b);
 let c = true;
 console.log(c);
+
